@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Electronics Repair Planner",
+    "slug": "electronics-repair-planner",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F7F2",
+    "android": { "package": "ca.vinix.repairplanner" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "ca.vinix.repairplanner" }
+  }
+}
